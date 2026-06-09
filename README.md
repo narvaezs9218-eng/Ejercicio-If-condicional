@@ -241,3 +241,80 @@ Console.WriteLine(Convert.ToString(myBool));   // convert bool to string
 
 //------------------------------------------------------------------------------
 
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        string licencia;
+        int anosEx;
+        
+        Console.WriteLine ("Tiene experiencia (si/no)");//ingresa si tiene experiencia
+        licencia = Console.ReadLine();
+        Console.WriteLine ("Ingrese años de experiencia"); //ingresa los años de experiencia
+        anosEx = Convert.ToInt32(Console.ReadLine());
+        
+        if (licencia == "si" && anosEx >=2) { //se evalua si tiene licencia y los años de experiencia son mas de dos
+            Console.WriteLine ("Estas aceptado"); //muestra que fue aceptado
+        }
+        
+        
+    }
+}
+
+
+//--------------------------------------------------------------------------------
+
+
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        string dia;
+
+        
+        Console.WriteLine ("Ingrese el dia"); //ingresa el dia de la semana
+        dia = Console.ReadLine();
+
+        if (dia == "sabado" || dia == "domingo" ) { //se evalua si es fin de semana
+        
+        Console.WriteLine ("Es fin de semana"); // muestra si es fin de semana
+    } else {
+        Console.WriteLine ("no es fin de semana"); // muestra si no es fin de semana
+    }
+}
+}
+
+
+//----------------------------------------------------------------------------------------------------
+
+
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        string dia;
+
+        
+        Console.WriteLine ("Ingrese el dia"); //ingresa el dia de la semana
+        dia = Console.ReadLine();
+
+        if (dia == "sabado" || dia == "domingo" ) { //se evalua si es fin de semana
+        
+        Console.WriteLine ("Es fin de semana"); // muestra si es fin de semana
+    } else {
+        Console.WriteLine ("no es fin de semana"); // muestra si no es fin de semana
+    }
+}
+}
+
+
+//---------------------------------------------------------------
+
+
+
