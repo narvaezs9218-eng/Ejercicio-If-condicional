@@ -1,5 +1,41 @@
 # Ejercicio-If-condicional
 
+
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+      if (20 > 18) 
+{
+  Console.WriteLine("20 is greater than 18");
+}
+
+    }
+}
+
+//---------------------------------------------------------
+
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+      int x = 20;
+int y = 18;
+if (x > y) 
+{
+  Console.WriteLine("x is greater than y");
+}
+    }
+} 
+
+
+//-------------------------------------------
+
+
 using System;
 
 namespace HelloWorld
